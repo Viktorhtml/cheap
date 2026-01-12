@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>cheap — Robux & Item Marketplace (Demo)</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="sab.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div class="brand">
+          <div class="logo">cheap</div>
+          <nav>
+            <a href="#how">How it works</a>
+            <a href="#items">Items</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <h1><span class="accent">cheap</span> — fast, easy steal a brainrot Market!</h1>
+            <p class="tagline">Buy virtual gear & items quickly. Demo payments only — not affiliated with Roblox.</p>
+            <div class="cta-row">
+              <button class="btn primary" id="exploreBtn">Explore items</button>
+              <button class="btn ghost" id="learnBtn">How it works</button>
+            </div>
+          </div>
+
+          <div class="hero-cards" aria-hidden="true">
+            <div class="card card-1">
+              <div class="card-img">✨</div>
+              <h4>Buy roblox accounts!</h4>
+              <div class="price">+ 5$</div>
+            </div>
+
+            <div class="card card-2">
+              <div class="card-img">🛡️</div>
+              <h4>buy items from differant roblox games!</h4>
+              <div class="price">+1$</div>
+            </div>
+
+            <div class="card card-3">
+              <div class="card-img">🎩</div>
+              <h4>everything is cheap!</h4>
+              <div class="price">+ 1$</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="how" class="how container">
+        <h2>How it works</h2>
+        <ol>
+          <li>Browse listings and pick an item.</li>
+          <li>we use paypal and you can pay in real life!).</li>
+          <li>if you use paypal pay cheapggshop .</li>
+        </ol>
+      </section>
+
+      <section id="items" class="items container">
+        <h2>Featured items</h2>
+        <div class="items-grid">
+          <!-- repeatable item -->
+          <article class="item">
+            <div class="item-art">
+              <img src="Group 6 (1).png" alt="group 1" loading="lazy" />
+            </div>
+            <h3>Esok sekolah 30M</h3>
+            <p class="muted">5.99 $</p>
+            <div class="item-row">
+              <div class="price">0 stock!</div>
+              <button class="btn ghost buy" data-name="steal a brainrot">Buy</button>
+            </div>
+          </article>
+
+          <article class="item">
+            <img src="Group 5.png" alt="group 1" loading="lazy" />
+            <h3>67 Brainrot 7.5m</h3>
+            <p class="muted">0 stock!</p>
+            <div class="item-row">
+              <div class="price">1$</div>
+              <button class="btn ghost buy" data-name="Titan Arm">Buy</button>
+            </div>
+          </article>
+          <article class="item">
+            <img src="Group 7.png" alt="group 1" loading="lazy" />
+            <h3>Secret Lucky Block</h3>
+            <p class="muted">0 stock!</p>
+            <div class="item-row">
+              <div class="price">5$</div>
+              <button class="btn ghost buy" data-name="Titan Arm">Buy</button>
+            </div>
+          </article>
+     </article>
+          <article class="item">
+            <img src="Group 8.png" alt="group 1" loading="lazy" />
+            <h3>Admin Lucky Block</h3>
+            <p class="muted">0 stock!</p>
+            <div class="item-row">
+              <div class="price">0.5$</div>
+              <button class="btn ghost buy" data-name="Titan Arm">Buy</button>
+            </div>
+          </article>
+           
+
+          <article class="item">
+            <img src="Group 4.png" alt="group 1" loading="lazy" />
+            <h3>Cooki and Milky rainbow!!!</h3>
+            <p class="muted">1 stock!</p>
+            <div class="item-row">
+              <div class="price">50 $!</div>
+              <button class="btn ghost buy" data-name="Titan Arm">Buy</button>
+            </div>
+          </article>
+
+          <article class="item">
+            <img src="Group 3.png" alt="group 1" loading="lazy" />
+            <h3>Tang Tang Keletang 33m</h3>
+            <p class="muted">1 stock</p>
+            <div class="item-row">
+              <div class="price">$4.99</div>
+              <button class="btn ghost buy" data-name="Shadow Gloves">Buy</button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>Not affiliated with or endorsed by Roblox. Demo marketplace for design purposes only.</small>
+      </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-content">
+        <h3 id="modalTitle">Demo Checkout</h3>
+        <p id="modalBody">Pay cheapggshop the amount ur brainrot cost!</p>
+        <div class="modal-actions">
+          <button class="btn ghost" id="cancelBtn">Cancel</button>
+          <button class="btn primary" id="confirmBtn">Confirm</button>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const exploreBtn = document.getElementById("exploreBtn");
+      const learnBtn = document.getElementById("learnBtn");
+      const modal = document.getElementById("modal");
+      const modalBody = document.getElementById("modalBody");
+      const cancelBtn = document.getElementById("cancelBtn");
+      const confirmBtn = document.getElementById("confirmBtn");
+
+      exploreBtn.addEventListener("click", () => document.getElementById("items").scrollIntoView({ behavior: "smooth" }));
+      learnBtn.addEventListener("click", () => document.getElementById("how").scrollIntoView({ behavior: "smooth" }));
+
+      document.querySelectorAll(".buy").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          const name = e.currentTarget.dataset.name;
+          modalBody.textContent = `You're about to purchase "$" — Pay cheapggshop the amount ur brainrot cost and type ur username and brainrot u bought on paypal.`;
+          modal.classList.remove("hidden");
+        });
+      });
+
+      cancelBtn.addEventListener("click", () => modal.classList.add("hidden"));
+      confirmBtn.addEventListener("click", () => {
+        confirmBtn.textContent = "Confirmed ✓";
+        setTimeout(() => modal.classList.add("hidden"), 900);
+      });
+
+      // close modal on background click
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.add("hidden");
+      });
+    </script>
+  </body>
+</html>

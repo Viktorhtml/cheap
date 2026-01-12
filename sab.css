@@ -1,0 +1,305 @@
+:root {
+  --bg1: #70e75e;
+  --bg2: #0c7300;
+  --accent1: #00ffcc;
+  --accent2: #2ed600;
+  --glass: rgb(69, 245, 0);
+  --muted: #cfcfe0;
+  --radius: 14px;
+  --container: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #0f172a;
+  background: linear-gradient(120deg, var(--bg1), var(--bg2));
+  background-size: 400% 400%;
+  animation: bgShift 12s ease infinite;
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.site-header {
+  padding: 18px 0;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-weight: 800;
+  font-size: 28px;
+  color: rgba(255, 255, 255, 0.95);
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+.brand nav a {
+  color: rgba(255, 255, 255, 0.9);
+  margin-left: 18px;
+  text-decoration: none;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+.hero {
+  padding: 60px 0;
+}
+.hero-inner {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+.hero-content {
+  flex: 1;
+  color: white;
+}
+.hero h1 {
+  font-size: 48px;
+  margin: 0 0 10px;
+  background: linear-gradient(90deg, #fff 0%, rgba(255, 255, 255, 0.9) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero .accent {
+  color: white;
+}
+.tagline {
+  margin: 0 0 18px;
+  opacity: 0.93;
+}
+.cta-row {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  border: 0;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn.primary {
+  background: linear-gradient(90deg, var(--accent1), #ff8fab);
+  color: white;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+.btn.ghost {
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+}
+
+.hero-cards {
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border-radius: 16px;
+  padding: 14px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 10px 30px rgba(11, 22, 60, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transform-origin: center;
+}
+.card .card-img {
+  font-size: 26px;
+}
+.card h4 {
+  margin: 0;
+  color: white;
+}
+.card .price {
+  background: linear-gradient(90deg, var(--accent2), #ffd9a6);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.card-1 {
+  animation: float 6s ease-in-out infinite;
+}
+.card-2 {
+  animation: float 7s ease-in-out infinite;
+  transform-origin: center;
+}
+.card-3 {
+  animation: float 5.5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px) rotate(-1deg);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@keyframes bgShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.how {
+  background: rgba(255, 255, 255, 0.06);
+  padding: 40px;
+  border-radius: 16px;
+  margin-top: 36px;
+  color: white;
+}
+.how h2 {
+  margin-top: 0;
+}
+.how ol {
+  margin: 0;
+  padding-left: 22px;
+}
+
+.items {
+  margin: 36px 0;
+  font-family: "Lilita One", sans-serif;
+  font-size: 19px;
+  outline: black;
+}
+.items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+.item {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(255, 255, 255, 0.02));
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(5, 10, 20, 0.12);
+  color: rgb(196, 220, 169);
+}
+.item-art {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: 8px;
+  overflow: hidden;
+}
+.item-art img {
+  width: 56px;
+  height: 56px;
+  display: block;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+.muted {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.price {
+  font-weight: 800;
+}
+
+.site-footer {
+  padding: 24px 0;
+  color: white;
+  opacity: 0.9;
+}
+
+/* modal */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(2, 6, 23, 0.45);
+  z-index: 40;
+}
+.modal.hidden {
+  display: none;
+}
+.modal-content {
+  background: white;
+  color: #041029;
+  padding: 20px;
+  border-radius: 12px;
+  min-width: 280px;
+  max-width: 420px;
+}
+.modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .hero-inner {
+    flex-direction: column;
+  }
+  .hero h1 {
+    font-size: 36px;
+  }
+  .hero-cards {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+/* small touches */
+.brand nav a:hover {
+  text-decoration: underline;
+}
+.btn.primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+.btn.ghost:hover {
+  transform: translateY(-3px);
+}
